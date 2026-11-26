@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<title>Brand &amp; Logo — placeholder layout, not a product screenshot</title>
+<rect width="1600" height="1000" fill="#e4ddd0"/>
+<text x="120" y="100" fill="#14120f" font-family="Georgia,serif" font-size="36">Brand &amp; Logo</text><rect x="120" y="160" width="400" height="560" fill="#f4efe6"/><circle cx="320" cy="360" r="82" fill="#14120f"/><rect x="230" y="500" width="180" height="16" fill="#14120f"/><rect x="260" y="532" width="120" height="10" fill="#c4b8a4"/><rect x="600" y="160" width="400" height="560" fill="#14120f"/><circle cx="800" cy="360" r="82" fill="#9ccbb6"/><rect x="710" y="500" width="180" height="16" fill="#f2ede3"/><rect x="740" y="532" width="120" height="10" fill="#9ccbb6"/><rect x="1080" y="160" width="400" height="560" fill="#f4efe6"/><circle cx="1280" cy="360" r="82" fill="#14120f"/><rect x="1190" y="500" width="180" height="16" fill="#14120f"/><rect x="1220" y="532" width="120" height="10" fill="#c4b8a4"/><text x="40" y="972" fill="#6f685c" font-family="ui-monospace,Menlo,monospace" font-size="20">PLACEHOLDER · not a product screenshot</text>
+</svg>

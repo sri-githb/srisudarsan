@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<title>AMS Showcase — placeholder layout, not a product screenshot</title>
+<rect width="1600" height="1000" fill="#e4ddd0"/>
+<rect x="70" y="48" width="1460" height="860" rx="8" fill="#14120f"/><rect x="86" y="64" width="10" height="10" rx="5" fill="#9ccbb6"/><rect x="104" y="64" width="10" height="10" rx="5" fill="#c4b8a4"/><rect x="122" y="64" width="10" height="10" rx="5" fill="#8d8374"/><rect x="88" y="92" width="1424" height="798" fill="#171512"/><text x="118" y="148" fill="#f2ede3" font-family="Georgia,serif" font-size="32">AMS Showcase</text><rect x="118" y="188" width="420" height="560" fill="#f2ede3"/><rect x="150" y="228" width="280" height="16" fill="#14120f"/><rect x="150" y="268" width="180" height="12" fill="#9ccbb6"/><rect x="590" y="188" width="400" height="260" fill="#24312c"/><rect x="1014" y="188" width="430" height="260" fill="#2a241e"/><rect x="590" y="472" width="854" height="276" fill="#1d1a16"/><text x="40" y="972" fill="#6f685c" font-family="ui-monospace,Menlo,monospace" font-size="20">PLACEHOLDER · not a product screenshot</text>
+</svg>
